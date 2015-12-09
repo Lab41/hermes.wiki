@@ -17,7 +17,6 @@ More information about the data is available in Ziegler et al.:
 The scripts to work with the Last.fm dataset are located [here](
 https://github.com/Lab41/hermes/tree/master/src/utils/book_crossing_etl).
 
-
 ## Jester
 
 The Jester dataset is a datset of jokes and ratings from Ken Goldberg at UC Berkeley, and can be found
@@ -45,6 +44,12 @@ More information about the data is available in Cantador et al.:
 > ACM conference on Recommender systems.
 
 The scripts to work with the Last.fm dataset are located [here](https://github.com/Lab41/hermes/tree/master/src/utils/lastfm_etl).
+
+## MovieLens
+
+The [MovieLens datasets](http://grouplens.org/datasets/movielens/) include user ratings of Movies, as well as genre information about the movies and user applied tags. There are various datasets of which the [1M](http://grouplens.org/datasets/movielens/1m/), [10M](http://grouplens.org/datasets/movielens/10m/), and [20M](http://grouplens.org/datasets/movielens/20m/) are supported by Hermes.
+
+The scripts to work with these datasets are located [here](https://github.com/Lab41/hermes/tree/master/src/utils/movielens_etl).
 
 ## Wikipedia
 
