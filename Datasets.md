@@ -34,7 +34,7 @@ The scripts to work with the Jester dataset are located [here](https://github.co
 
 ## Last.fm
 
-The [last.fm](http://www.last.fm/) HetRec 2011 dataset includes the play counts of a set of artists by a set of users. Also included are tags applied by the users to the artists and a social network graph of the users friends. The dataset comes from [last.fm](http://last.fm) and was
+The [last.fm](http://www.last.fm/) HetRec 2011 dataset includes the play counts of a set of artists by a set of users. Also included are tags applied by the users to the artists and a social network graph of the users friends. The dataset comes from last.fm and was
 compiled by Ignacio Fernández-Tobías, Iván Cantador, and Alejandro Bellogín
 and is available [here](http://grouplens.org/datasets/hetrec-2011/).
 
@@ -45,3 +45,9 @@ More information about the data is available in Cantador et al.:
 > ACM conference on Recommender systems.
 
 The scripts to work with the Last.fm dataset are located [here](https://github.com/Lab41/hermes/tree/master/src/utils/lastfm_etl).
+
+## Wikipedia
+
+The [Wikipedia](https://en.wikipedia.org/) dataset comes from the full-history dumps of Wikipedia, availible [here](https://dumps.wikimedia.org/enwiki/latest/) with file names like 'pages-meta-history'. It contains the full edit history of Wikipedia.
+
+The scripts to work with the Wikipedia dataset are located [here](https://github.com/Lab41/hermes/blob/master/src/utils/xml_to_json.py).
