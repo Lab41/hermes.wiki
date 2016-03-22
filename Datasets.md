@@ -19,7 +19,7 @@ https://github.com/Lab41/hermes/tree/master/src/utils/book_crossing_etl).
 
 ## Jester
 
-The Jester dataset is a datset of jokes and ratings from Ken Goldberg at UC Berkeley, and can be found
+The Jester dataset is a set of jokes and ratings from Ken Goldberg at UC Berkeley, and can be found
 [here](http://eigentaste.berkeley.edu/dataset/).There are only about one hundred items in the dataset but thousands of users leading to a very high density of ratings.
 
 More information about the data is available in Goldber et. al:
@@ -51,8 +51,22 @@ The [MovieLens datasets](http://grouplens.org/datasets/movielens/) include user 
 
 The scripts to work with these datasets are located [here](https://github.com/Lab41/hermes/tree/master/src/utils/movielens_etl).
 
+## OpenStreetMap
+
+The [OpenStreetMap](https://www.openstreetmap.org/) dataset comes from the full-history dumps of OpenStreetMap, available [here](https://planet.openstreetmap.org/planet/full-history/)
+
+The scripts to work with the OpenStreetMap dataset are located
+[here](https://github.com/Lab41/hermes/tree/master/src/utils/osm_etl).
+
+
+## Python Git Repositories
+
+The git dataset comes from various Python projects downloaded from Github. The
+script to download the data is
+[here](://github.com/Lab41/hermes/blob/master/src/utils/code_etl/download_data.sh).
+
 ## Wikipedia
 
-The [Wikipedia](https://en.wikipedia.org/) dataset comes from the full-history dumps of Wikipedia, availible [here](https://dumps.wikimedia.org/enwiki/latest/) with file names like 'pages-meta-history'. It contains the full edit history of Wikipedia.
+The [Wikipedia](https://en.wikipedia.org/) dataset comes from the full-history dumps of Wikipedia, available [here](https://dumps.wikimedia.org/enwiki/latest/) with file names like 'pages-meta-history'. It contains the full edit history of Wikipedia.
 
 The scripts to work with the Wikipedia dataset are located [here](https://github.com/Lab41/hermes/blob/master/src/utils/xml_to_json.py).
