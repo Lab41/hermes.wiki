@@ -17,10 +17,10 @@ Install Spark
 
     wget http://d3kbcqa49mib13.cloudfront.net/spark-2.0.2-bin-hadoop2.7.tgz 
     tar xzf spark-2.0.2-bin-hadoop2.7.tgz
-    cd spark-2.0.2-bin-hadoop2.7
 
 Run Spark
 
+    cd spark-2.0.2-bin-hadoop2.7
     PYSPARK_PYTHON=python3 bin/pyspark --master local[30] --driver-memory 8g
 
 Execute a Hermes python script
