@@ -7,7 +7,6 @@ Install Anaconda
     wget https://repo.continuum.io/archive/Anaconda2-4.2.0-Linux-x86_64.sh 
     chmod +x Anaconda2-4.2.0-Linux-x86_64.sh
     ./Anaconda2-4.2.0-Linux-x86_64.sh 
-    source ~/.bashrc
 
 Install Hermes dependencies
 
