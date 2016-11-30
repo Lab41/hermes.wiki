@@ -65,6 +65,10 @@ The git dataset comes from various Python projects downloaded from Github. The
 script to download the data is
 [here](://github.com/Lab41/hermes/blob/master/src/utils/code_etl/download_data.sh).
 
+## Kaggle 
+
+The Kaggle dataset is the [Meta Kaggle dataset](https://www.kaggle.com/kaggle/meta-kaggle) regarding the user statistics and run history for the various competitions (or other data exploration) that Kaggle hosts.  In particular we utilize the files Scripts.csv and ScriptVersions.csv, though other files may also be applicable.  This data is released under [CC BY-NC-SA 4.0 License](https://creativecommons.org/licenses/by-nc-sa/4.0/).  You will likely need to join Kaggle to download the data (though that is highly recommended for the other datasets they have on their site).
+
 ## Wikipedia
 
 The [Wikipedia](https://en.wikipedia.org/) dataset comes from the full-history dumps of Wikipedia, available [here](https://dumps.wikimedia.org/enwiki/latest/) with file names like 'pages-meta-history'. It contains the full edit history of Wikipedia.
