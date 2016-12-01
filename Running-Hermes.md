@@ -25,7 +25,7 @@ Clone the Hermes repository!  Also, while you are at it create a zip file of the
     zip -r hermes.zip src __init__.py
     cd ..
 
-Convert the data into json files.  The exact format varies on which dataset you are working with but to convert the Kaggle dataset, you would do the following where you modify the paths dependent upon where your files are located:
+Convert the data into json files.  The exact format varies on which dataset you are working with. For example, to convert the Kaggle dataset, you would do the following (of course modifying the paths dependent upon where your files are located):
 
     python hermes/src/utils/kaggle_etl/scripts_to_json.py /path/to/kaggle/files/ -o /output/directory/
 
@@ -38,6 +38,6 @@ Run Spark
 While you are in Spark, execute a Hermes python script
 
     # Python 2 Version
-    execfile("hermes.py")
+    execfile('hermes_script.py')
     # Python 3 Version
-    exec(open('hermes.py').read())
+    exec(open('hermes_script.py').read())
