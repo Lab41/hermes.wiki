@@ -63,7 +63,7 @@ The scripts to work with the OpenStreetMap dataset are located
 
 The git dataset comes from various Python projects downloaded from Github. The
 script to download the data is
-[here](://github.com/Lab41/hermes/blob/master/src/utils/code_etl/download_data.sh).
+[here](https://github.com/Lab41/hermes/blob/master/src/utils/code_etl/download_data.sh).
 
 ## Kaggle 
 
